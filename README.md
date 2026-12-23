@@ -203,27 +203,29 @@ Our objective is to determine where technology provides the greatest overall val
 
 The following licenses are preferred starting points for new first-party projects that have been designated for open-source publication.
 
-| Project or Component | Preferred License |
-|---|---|
-| Standalone open-source software | GPL-3.0-only |
-| Open-source software libraries | GPL-3.0-only |
-| Open-source embedded firmware | GPL-3.0-only |
-| Open-source web applications | AGPL-3.0-only |
-| Open-source network services | AGPL-3.0-only |
-| Extensible desktop platforms | GPL-3.0-only with an approved plugin exception where appropriate |
-| Extensible web platforms | AGPL-3.0-only with an approved plugin exception where appropriate |
-| Public SDKs and API clients | Apache-2.0 |
-| Public plugin interfaces | Apache-2.0 |
-| Integration and interoperability libraries | Apache-2.0 |
-| Example integrations and plugins | MIT or Apache-2.0 |
-| Open-source hardware | CERN-OHL-S-2.0 |
-| PCB designs and schematics | CERN-OHL-S-2.0 |
-| Mechanical designs and CAD | CERN-OHL-S-2.0 |
-| Open-source documentation | CC-BY-SA-4.0 |
-| Logos, trademarks, and brand assets | Project-specific trademark and usage policy |
-| Proprietary projects and components | All rights reserved or applicable proprietary license |
-| Alternative commercial licensing | Individually negotiated commercial agreement |
-| Existing community projects | Existing license and community conventions |
+| Project or Component | Preferred License | License family | Closed-source derivatives? | Reciprocity & source obligations | Attribution, notices & patents |
+|---|---|---|---|---|---|
+| Standalone open-source software | GPL-3.0-only | Strong software copyleft | No | Derivatives must remain GPL-3.0-only; source must be made available to recipients | Preserve notices; mark changes; explicit patent grant |
+| Open-source software libraries | GPL-3.0-only | Strong software copyleft | No | Covered libraries and derivative works must remain GPL-3.0-only; source must be made available to recipients | Preserve notices; mark changes; explicit patent grant |
+| Open-source embedded firmware | GPL-3.0-only | Strong software copyleft | No | Distributed firmware derivatives must remain GPL-3.0-only; source must be made available to recipients | Preserve notices; mark changes; explicit patent grant |
+| Open-source web applications | AGPL-3.0-only | Network copyleft | No | Derivatives must remain AGPL-3.0-only; source must be offered to users interacting with the modified application over a network | Preserve notices; mark changes; explicit patent grant |
+| Open-source network services | AGPL-3.0-only | Network copyleft | No | Modified versions offered as a network service must offer corresponding source under AGPL-3.0-only | Preserve notices; mark changes; explicit patent grant |
+| Extensible desktop platforms | GPL-3.0-only with an approved plugin exception where appropriate | Strong software copyleft + plugin exception | Core: no. Approved plugins: yes | Core and derivative source must remain GPL-3.0-only; approved plugin interfaces may support separately licensed or proprietary plugins | Preserve notices; mark changes; explicit patent grant; plugin exception must be approved |
+| Extensible web platforms | AGPL-3.0-only with an approved plugin exception where appropriate | Network copyleft + plugin exception | Core: no. Approved plugins: yes | Core and derivative source must remain AGPL-3.0-only with the network source offer; approved plugin interfaces may support separately licensed or proprietary plugins | Preserve notices; mark changes; explicit patent grant; plugin exception must be approved |
+| Public SDKs and API clients | Apache-2.0 | Permissive | Yes | None beyond keeping license notices with redistributed code | Attribution, `NOTICE` file, mark changes; explicit patent grant with termination clause |
+| Public plugin interfaces | Apache-2.0 | Permissive | Yes | None beyond keeping license notices with redistributed code | Attribution, `NOTICE` file, mark changes; explicit patent grant with termination clause |
+| Integration and interoperability libraries | Apache-2.0 | Permissive | Yes | None beyond keeping license notices with redistributed code | Attribution, `NOTICE` file, mark changes; explicit patent grant with termination clause |
+| Example integrations and plugins | MIT or Apache-2.0 | Permissive | Yes | None beyond keeping license notices with redistributed code | MIT: copyright and license notice only, no explicit patent grant. Apache-2.0: attribution, `NOTICE` file, mark changes, explicit patent grant |
+| Open-source hardware | CERN-OHL-S-2.0 | Strongly reciprocal hardware | No | Modified covered designs and source must be made available under CERN-OHL-S-2.0; manufactured products may be sold commercially | Preserve notices; identify modifications; provide complete source for modified covered designs |
+| PCB designs and schematics | CERN-OHL-S-2.0 | Strongly reciprocal hardware | No | Modified covered designs and source must be made available under CERN-OHL-S-2.0; manufactured products may be sold commercially | Preserve notices; identify modifications; provide complete source for modified covered designs |
+| Mechanical designs and CAD | CERN-OHL-S-2.0 | Strongly reciprocal hardware | No | Modified covered designs and source must be made available under CERN-OHL-S-2.0; manufactured products may be sold commercially | Preserve notices; identify modifications; provide complete source for modified covered designs |
+| Open-source documentation | CC-BY-SA-4.0 | Share-alike documentation | No | Adapted documentation must be shared under CC-BY-SA-4.0 or a compatible license | Attribution, license notice or link, indicate changes |
+| Logos, trademarks, and brand assets | Project-specific trademark and usage policy | Brand / trademark policy | No — permission required | No source obligations; use is governed by the applicable policy | Follow the specific attribution and usage rules; no trademark rights granted by implication |
+| Proprietary projects and components | All rights reserved or applicable proprietary license | Proprietary | By permission only | No public source obligation | No rights except those expressly granted |
+| Alternative commercial licensing | Individually negotiated commercial agreement | Commercial / negotiated | Yes, per agreement | Per agreement | Per agreement, which may define attribution, notice, and royalty terms |
+| Existing community projects | Existing license and community conventions | Inherited / existing | Per existing license | Per existing license | Preserve existing notices, attribution, and conventions |
+
+This table is a practical summary of the licenses' usual differences; the applicable license text controls. "Closed-source derivatives" refers to derivative works of the covered project itself. It does not override section 6: independent plugins, extensions, and integrations using approved public interfaces may be developed and distributed under their own licenses, including proprietary ones.
 
 These guidelines are not mandates.
 
