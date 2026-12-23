@@ -468,9 +468,9 @@ We believe that the best way to maintain our position within an open-source comm
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FortneyManufacturingLLC/branding/main/fortney-manufacturing/logos/current/fortneymfg-f-mark-white.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FortneyManufacturingLLC/branding/main/fortney-manufacturing/logos/current/fortneymfg-f-mark-color.svg">
-    <img src="https://raw.githubusercontent.com/FortneyManufacturingLLC/branding/main/fortney-manufacturing/logos/current/fortneymfg-f-mark-color.svg" alt="Fortney Manufacturing" width="32">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FortneyManufacturingLLC/branding/main/fortney-manufacturing/logos/current/fortneymfg-icon-white.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FortneyManufacturingLLC/branding/main/fortney-manufacturing/logos/current/fortneymfg-icon-color.svg">
+    <img src="https://raw.githubusercontent.com/FortneyManufacturingLLC/branding/main/fortney-manufacturing/logos/current/fortneymfg-icon-color.svg" alt="FortneyMFG icon" width="64">
   </picture>
   <br>
   <sub>Fortney Manufacturing LLC · Open Source, Community Stewardship &amp; Intellectual Property Policy</sub>
