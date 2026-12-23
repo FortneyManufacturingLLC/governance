@@ -1,5 +1,17 @@
-# Fortney Manufacturing LLC
-## Open Source, Community Stewardship & Intellectual Property Policy
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/fortneymfg-wordmark-white.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/fortneymfg-wordmark-color.svg">
+    <img src="assets/fortneymfg-wordmark-color.svg" alt="FortneyMFG — Fortney Manufacturing LLC" width="560">
+  </picture>
+</p>
+
+<h1 align="center">Open Source, Community Stewardship<br>&amp; Intellectual Property Policy</h1>
+
+<p align="center">
+  <img alt="Fortney Manufacturing LLC — Open Source &amp; IP Policy" src="https://img.shields.io/badge/Fortney%20Manufacturing%20LLC-Open%20Source%20%26%20IP%20Policy-19457D?style=flat-square&labelColor=BCC4CC">
+  <img alt="Status: work in progress" src="https://img.shields.io/badge/status-work%20in%20progress-19457D?style=flat-square&labelColor=BCC4CC">
+</p>
 
 > **Status:** Work in progress — this document reflects Fortney Manufacturing LLC's current thinking and may change as it is refined.
 
@@ -451,3 +463,15 @@ Fortney Manufacturing's objective is to build sustainable technology ecosystems 
 We believe that the best way to maintain our position within an open-source community is not through ownership or control, but by consistently providing enough value that the community chooses to continue working alongside us.
 
 **Contribute through development. Contribute through funding. Help move the community forward.**
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/fortneymfg-f-mark-white.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/fortneymfg-f-mark-color.svg">
+    <img src="assets/fortneymfg-f-mark-color.svg" alt="Fortney Manufacturing" width="32">
+  </picture>
+  <br>
+  <sub>Fortney Manufacturing LLC · Open Source, Community Stewardship &amp; Intellectual Property Policy</sub>
+</p>
